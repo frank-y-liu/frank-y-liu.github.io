@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>projects · Frank Liu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/projects.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="index.html">Frank Liu</a>
+    <div class="nav-links">
+      <a href="index.html">about</a>
+      <!-- <a href="people.html">people</a> -->
+      <a href="publications.html">publications</a>
+      <a href="projects.html" aria-current="page">projects</a>
+      <a href="teaching.html">teaching</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+  <h1 class="page-title">Projects</h1>
+  <section class="project-grid" aria-label="Research projects">
+    <article class="project-card" id="weather">
+      <h3>Generative AI for Weather and Environmental Modeling</h3>
+      <figure class="project-figure">
+        <img src="assets/img/projects/weather.webp" alt="Regional weather downscaling pipeline combining ERA5, Aurora, and a diffusion model." width="1101" height="664" loading="lazy" decoding="async">
+        <figcaption>Apeliotes regional downscaling framework (Frastali et al., Fig. 1).</figcaption>
+      </figure>
+      <p>This project focuses on the development of AI methods for high-resolution weather prediction and environmental modeling. The research includes diffusion-based methods for downscaling global weather forecasts to kilometer-scale atmospheric fields at multiple altitudes, as well as high-resolution physics-based simulations to study urban microclimates, extreme heat, and their socioeconomic impacts in the Hampton Roads region.</p>
+      <div class="project-papers">
+        <h4>Selected publications</h4>
+        <ul>
+          <li><a href="https://arxiv.org/abs/2607.17037">Apeliotes: A Diffusion-Based Modeling Framework for km-Scale Multi-Level Atmospheric Fields</a><span class="paper-venue">IEEE ICMLA, 2026</span></li>
+          <li><a href="https://doi.org/10.1007/s11356-025-36928-w">High-Resolution Modeling of Extreme Heat Events with Socioeconomic Consideration: A Real-Case WRF–LES Approach</a><span class="paper-venue">Environmental Science and Pollution Research, 2025</span></li>
+        </ul>
+      </div>
+    </article>
+    <article class="project-card" id="control">
+      <h3>Modeling and Control of Scientific Facilities</h3>
+      <figure class="project-figure">
+        <img src="assets/img/projects/control.webp" alt="Schematic of the helium refrigeration loop and hydrogen moderator cooling trains at SNS." width="1101" height="562" loading="lazy" decoding="async">
+        <figcaption>Cryogenic moderator system at the Spallation Neutron Source (Maldonado et al., Fig. 1).</figcaption>
+      </figure>
+      <p>This project focuses on integrating physics-based simulations, machine learning, and
+      experimental data for the modeling and control of complex dynamical systems. The research
+      includes the development of data-driven models of the cryogenic moderator system at Oak
+      Ridge National Laboratory’s Spallation Neutron Source and their application to controller
+      optimization. Experimental results demonstrated improved transient response during beam
+	trips.</p>
+      <div class="project-papers">
+        <h4>Selected publications</h4>
+        <ul>
+          <li><a href="https://doi.org/10.1109/CCTA60707.2024.10666628">Transient Optimization of the Cryogenic Moderator System Controller at the Spallation Neutron Source for Improved Performance</a><span class="paper-venue">IEEE CCTA, 2024</span></li>
+          <li><a href="https://doi.org/10.1088/1757-899X/1301/1/012088">Dynamic Systems Modeling of the Spallation Neutron Source Cryogenic Moderator System to Optimize Transient Control and Prepare for Power Upgrades</a><span class="paper-venue">IOP Conference Series: Materials Science and Engineering, 2024</span></li>
+        </ul>
+      </div>
+    </article>
+    <article class="project-card" id="physics-priors">
+      <h3>Physics-Informed Machine Learning</h3>
+      <figure class="project-figure">
+        <img src="assets/img/projects/physics-priors.webp" alt="Comparison of learned pendulum trajectories and energies with and without physics regularization." width="1101" height="481" loading="lazy" decoding="async">
+        <figcaption>Hamiltonian neural networks with and without physics regularizers (Liu and Chowdhury, Fig. 2).</figcaption>
+      </figure>
+      <p>This project investigates the use of approximate physics models to improve machine
+      learning from limited data. The research formulates physics-based priors as generalized
+      regularizers within the framework of structural risk minimization, accounting for
+      uncertainties in the prior models. Experiments on dynamical systems and partial
+      differential equations demonstrated improved generalization, with reductions in test error
+	of up to two orders of magnitude.
+	</p>
+      <div class="project-papers">
+        <h4>Selected publications</h4>
+        <ul>
+          <li><a href="https://arxiv.org/abs/2312.08678">Deep Learning with Physics Priors as Generalized Regularizers</a><span class="paper-venue">NeurIPS AI for Science Workshop, 2023</span></li>
+        </ul>
+      </div>
+    </article>
+    <article class="project-card" id="edge-ai">
+      <h3>Low-Latency AI and Hardware Acceleration</h3>
+      <figure class="project-figure">
+        <img src="assets/img/projects/edge-ai.webp" alt="Diagram of a random forest with multiple decision trees and an aggregation stage." width="1101" height="694" loading="lazy" decoding="async">
+        <figcaption>Random forest model for FPGA implementation (Miniskar et al., Fig. 3).</figcaption>
+      </figure>
+      <p>This project focuses on the development of efficient machine learning implementations for real-time scientific applications using FPGAs and heterogeneous computing platforms. A streaming random forest implementation for particle beam monitoring at Oak Ridge National Laboratory’s Spallation Neutron Source achieved a computing latency of 60 nanoseconds. Related research includes neural network deployment on AMD Versal architectures and the development of FPGA design tools for scientific machine learning.</p>
+      <div class="project-papers">
+        <h4>Selected publications</h4>
+        <ul>
+          <li><a href="https://www.osti.gov/servlets/purl/1887687">Ultra Low Latency Machine Learning for Scientific Edge Applications</a><span class="paper-venue">IEEE FPL, 2022</span></li>
+          <li><a href="https://doi.org/10.1109/HPEC58863.2023.10363622">Errant Beam Detection Using the AMD Versal ACAP and Vitis AI</a><span class="paper-venue">IEEE HPEC, 2023</span></li>
+          <li><a href="https://iris-programming.github.io/pdf/young2023adrastea.pdf">Adrastea: An Efficient FPGA Design Environment for Heterogeneous Scientific Computing and Machine Learning</a><span class="paper-venue">SMC 2022, revised proceedings</span></li>
+        </ul>
+      </div>
+    </article>
+    <article class="project-card" id="river-networks">
+      <h3>Large-Scale River Network Modeling and Simulation</h3>
+      <figure class="project-figure">
+        <img src="assets/img/projects/river-networks.png" alt="Simulated flow and channel cross-sectional area in the Guadalupe and San Antonio river networks at six times during a storm event." width="1093" height="1161" loading="lazy" decoding="async">
+        <figcaption>Simulation of the Guadalupe and San Antonio river networks during a 14-day storm event (Liu and Hodges, Fig. 13).</figcaption>
+      </figure>
+      <p>This project focuses on the development of scalable numerical methods for fully dynamic simulation of large-scale river networks using the nonlinear Saint-Venant equations. By adapting numerical algorithms from electronic circuit simulation, the project demonstrated the capability to simulate major river systems in Texas, including the Guadalupe and San Antonio rivers. The simulator achieved over 330 times real-time performance on a desktop computer for a river network spanning approximately 15,000 km with 130,000 computational nodes. Related research addresses numerical stability, consistent initial conditions, and the treatment of variable channel topography.</p>
+      <div class="project-papers">
+        <h4>Selected publications</h4>
+        <ul>
+          <li><a href="https://doi.org/10.1016/j.envsoft.2013.09.013">Applying Microprocessor Analysis Methods to River Network Modelling</a><span class="paper-venue">Environmental Modelling &amp; Software, 2014</span></li>
+          <li><a href="https://hess.copernicus.org/articles/21/4959/2017/">Consistent Initial Conditions for the Saint-Venant Equations in River Network Modeling</a><span class="paper-venue">Hydrology and Earth System Sciences, 2017</span></li>
+          <li><a href="https://hess.copernicus.org/articles/24/4001/2020/">A New Form of the Saint-Venant Equations for Variable Topography</a><span class="paper-venue">Hydrology and Earth System Sciences, 2020</span></li>
+        </ul>
+        <p class="project-software">Software: <a href="https://github.com/frank-y-liu/SPRNT">SPRNT — Simulation Program for River Networks</a></p>
+      </div>
+    </article>
+    <article class="project-card" id="vlsi-modeling">
+      <h3>Statistical Modeling and Simulation for VLSI Design</h3>
+      <figure class="project-figure">
+        <img src="assets/img/projects/vlsi-time-unrolling.webp" alt="Time-unrolling formulation for sensitivity analysis of dynamic systems, showing the block structure of the adjoint system together with the forward and backward discretization operators." width="957" height="1062" loading="lazy" decoding="async">
+        <figcaption>Time-unrolling formulation for dynamic-system sensitivity analysis, showing the block structure and forward/backward discretization operators (Liu and Feldmann, Fig. 1 with adjacent equations).</figcaption>
+      <p> This project focuses on the development of statistical modeling, machine learning, and
+      numerical methods for integrated circuit design and manufacturing. The research includes
+      compressed sensing for low-cost silicon characterization, spatial correlation modeling,
+      machine learning for lithography variability prediction, and statistical modeling of
+      nanoscale transistor variability. Related research includes the development of adjoint
+      sensitivity methods for efficient analysis and optimization of electronic circuits and
+	other dynamical systems.</p>
+      <div class="project-papers">
+        <h4>Selected publications</h4>
+        <ul>
+          <li><a href="https://doi.org/10.1109/TCAD.2011.2164536">Virtual Probe: A Statistical Framework for Low-Cost Silicon Characterization of Nanoscale Integrated Circuits</a><span class="paper-venue">IEEE Transactions on Computer-Aided Design, 2011</span></li>
+          <li><a href="https://doi.org/10.1145/1278480.1278684">A General Framework for Spatial Correlation Modeling in VLSI Design</a><span class="paper-venue">IEEE/ACM DAC, 2007</span></li>
+          <li><a href="https://doi.org/10.1145/1629911.1630053">Predicting Variability in Nanoscale Lithography Processes</a><span class="paper-venue">IEEE/ACM DAC, 2009</span></li>
+          <li><a href="https://doi.org/10.1109/TVLSI.2010.2043694">Statistical Modeling and Simulation of Threshold Variation Under Random Dopant Fluctuations and Line-Edge Roughness</a><span class="paper-venue">IEEE Transactions on VLSI Systems, 2011</span></li>
+          <li><a href="https://doi.org/10.1145/2593069.2593080">A Time-Unrolling Method to Compute Sensitivity of Dynamic Systems</a><span class="paper-venue">IEEE/ACM DAC, 2014</span></li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span>Copyright Frank Liu 2026</span>
+    <span>Hosted by <a href="https://pages.github.com/">GitHub Pages</a>.</span>
+  </div>
+</footer>
+
+</body>
+</html>

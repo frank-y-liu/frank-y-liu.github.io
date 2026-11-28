@@ -1,0 +1,17 @@
+  /* Page-specific styles; the shared site stylesheet is unchanged. */
+  .project-grid { margin-top: 2rem; align-items: stretch; }
+  .project-card { min-width: 0; }
+  .project-figure { margin: .25rem 0 1rem; }
+  .project-figure img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10;
+    object-fit: contain; background: #fff; border: 1px solid var(--rule); }
+  .project-figure figcaption { font-size: .75rem; line-height: 1.4;
+    color: var(--ink-soft); margin-top: .4rem; }
+  .project-card .project-papers { margin-top: auto; padding-top: .5rem; }
+  .project-papers h4 { font-family: inherit; font-size: .85rem; font-weight: 500;
+    margin: 0 0 .55rem; }
+  .project-papers ul { list-style: none; padding: 0; margin: 0; }
+  .project-papers li { font-size: .85rem; line-height: 1.4; margin: 0 0 .65rem; }
+  .project-papers li:last-child { margin-bottom: 0; }
+  .project-papers .paper-venue { display: block; color: var(--ink-soft); font-size: .78rem; }
+
+  .project-papers .project-software { margin: .65rem 0 0; font-size: .85rem; }
